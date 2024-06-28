@@ -1,1 +1,1 @@
-[https://teamup.org/](https://teamup.org/)
+[https://teamup.org/apps/](https://teamup.org/apps/)
